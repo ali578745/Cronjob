@@ -1,0 +1,12 @@
+*.db
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite
+*.sqlite3
+.vscode/
+.DS_Store
+Thumbs.db
